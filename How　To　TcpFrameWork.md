@@ -30,6 +30,9 @@ sendS->ReceiveAsync(
                         std::cout<<"受信失敗";
                 else
                         std::cout<<"データ受信完了"
+　　　　　　　　　　　　　　//falseを返すとReceiveは終了
+　　　　　　　　　　　　　　//trueを返すと再び受信を受け付ける
+　　　　　　　　　　　　　　return false;
         }
 );
 
