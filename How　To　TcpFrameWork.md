@@ -1,7 +1,7 @@
 ```
 //クライアントの接続を受け付けるためのソケットを作成する
 //（ポート番号,最大接続数）
-tcpframework::ServerSocket serverS(19132, 5);
+ServerSocket serverS(19132, 5);
 
 //この二つはソケットの準備だと思っておけばよい
 serverS.Bind();
